@@ -61,7 +61,6 @@ display: none;
 .Full_image{
   height: 400px;
   width: 300px;
-   padding:10px  20px 40px;
    display: flex;
   gap: 20px;
 position: relative;
@@ -112,5 +111,5 @@ transform: translate(-50%,-50%);
   .parent{
     grid-template-columns: repeat(2,45%);
   }
-  
+
 }
